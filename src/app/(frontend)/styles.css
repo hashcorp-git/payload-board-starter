@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* 해시코퍼레이션 게시판 플러그인의 클래스도 Tailwind 가 스캔 (필수) */
+@source "../../../node_modules/@hashcorp/payload-board-plugin/src/**/*.{ts,tsx}";
+
+html, body {
+  font-family: 'Pretendard Variable', Pretendard, -apple-system, system-ui, sans-serif;
+}
